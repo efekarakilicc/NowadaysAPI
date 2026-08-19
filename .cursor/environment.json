@@ -1,0 +1,3 @@
+{
+  "install": "export DEBIAN_FRONTEND=noninteractive\nsudo apt-get update -qq\nsudo apt-get install -y -qq dotnet-sdk-8.0\ndotnet restore\ndotnet build --no-restore"
+}
